@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths xmlns:android="http://schemas.android.com/apk/res/android">
+    <!--
+    Define una ruta compartible.
+    - name: Un nombre para la ruta.
+    - path: La subcarpeta dentro del directorio raíz definido. El "." significa el directorio raíz mismo.
+    - external-files-path: Representa el directorio raíz del almacenamiento externo específico de tu app.
+      Es el lugar recomendado para guardar archivos como fotos.
+    -->
+    <external-files-path
+        name="my_images"
+        path="." />
+</paths>

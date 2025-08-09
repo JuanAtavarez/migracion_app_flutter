@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <!--
+    Este es el item del menú que nos llevará a la pantalla "Acerca de".
+    - android:title: El texto que se mostrará.
+    - app:showAsAction="ifRoom": Muestra el ítem como un ícono si hay espacio,
+      de lo contrario, lo pone en el menú de tres puntos.
+    - android:icon: El ícono que se usará.
+    -->
+    <item
+        android:id="@+id/action_about"
+        android:icon="@drawable/ic_info"
+        android:title="Acerca de"
+        app:showAsAction="ifRoom" />
+
+</menu>
